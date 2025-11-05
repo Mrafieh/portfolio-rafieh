@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Muhammad Rafieh</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ==============================
+       ABOUT PAGE (One Screen Layout)
+       ============================== */
+    .about-section {
+      height: 100vh; /* full screen, no scrolling */
+      background: #0d1117;
+      color: #e6e6e6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 0 80px;
+    }
+
+    .about-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1100px;
+      width: 100%;
+      gap: 60px;
+    }
+
+    /* Left Side Photo */
+    .about-photo {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .about-photo .photo-outline {
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      border: 6px solid #ffb400;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 0 40px rgba(255, 180, 0, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .about-photo .photo-outline:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 50px rgba(255, 180, 0, 0.7);
+    }
+
+    .about-photo .photo-outline img {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    /* Right Side Text */
+    .about-text {
+      flex: 2;
+      text-align: left;
+    }
+
+    .about-text h2 {
+      font-size: 2.5rem;
+      color: #ffb400;
+      margin-bottom: 20px;
+    }
+
+    .about-text p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #ddd;
+      margin-bottom: 15px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 1024px) {
+      .about-section {
+        height: auto;
+        padding: 60px 40px;
+      }
+
+      .about-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .about-photo {
+        margin-bottom: 30px;
+      }
+
+      .about-text h2 {
+        font-size: 2rem;
+      }
+
+      .about-text p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">Portfolio</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.pdf" target="_blank">Resume</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <div class="about-container">
+      <!-- Left Photo -->
+      <div class="about-photo">
+        <div class="photo-outline">
+          <img src="rafieh.jpg" alt="Muhammad Rafieh">
+        </div>
+      </div>
+
+      <!-- Right Text -->
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>Hello! I’m <strong>Muhammad Rafieh</strong>, a passionate and dedicated Python Developer currently pursuing my Bachelor of Engineering in Computer Science at AJ Institute of Engineering and Technology, Mangalore.</p>
+
+        <p>I enjoy exploring new technologies and developing efficient, creative solutions using Python. My main interests are <strong>Data Science</strong> and <strong>Machine Learning</strong>, along with software development and web technologies.</p>
+
+        <p>As a 3rd-year engineering student, I’m focused on improving my programming skills, building meaningful projects, and gaining hands-on experience that will help me grow into a professional software developer.</p>
+
+        <p>Outside academics, I enjoy learning about new tools, improving my coding style, and working on projects that enhance my technical and problem-solving abilities.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Muhammad Rafieh | Portfolio</p>
+  </footer>
+</body>
+</html>

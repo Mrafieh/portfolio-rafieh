@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Rafieh | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">Portfolio</div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header>
+    <div class="hero-container">
+      <div class="hero-text">
+        <p class="intro">Hi, I'm</p>
+        <h1>Muhammad Rafieh</h1>
+        <p class="typing"></p>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-outline">
+          <img src="rafieh.jpg" alt="Muhammad Rafieh">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Muhammad Rafieh | Portfolio</p>
+  </footer>
+
+  <!-- Typing Animation JS -->
+  <script>
+    const typedText = [
+      "Software Engineer | Python Developer | Data Science Enthusiast"
+      
+    ];
+
+    let i = 0, j = 0;
+    let currentText = '';
+    let isDeleting = false;
+    const speed = 100;       // typing speed
+    const deleteSpeed = 50;  // deleting speed
+    const pauseTime = 1000;  // pause after typing full text
+    const typingElement = document.querySelector(".typing");
+
+    function type() {
+      let fullText = typedText[i];
+
+      if (!isDeleting) {
+        currentText = fullText.slice(0, j + 1);
+        j++;
+      } else {
+        currentText = fullText.slice(0, j - 1);
+        j--;
+      }
+
+      typingElement.textContent = currentText;
+
+      if (!isDeleting && j === fullText.length) {
+        isDeleting = true;
+        setTimeout(type, pauseTime);
+      } else if (isDeleting && j === 0) {
+        isDeleting = false;
+        i = (i + 1) % typedText.length;
+        setTimeout(type, speed);
+      } else {
+        setTimeout(type, isDeleting ? deleteSpeed : speed);
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", type);
+  </script>
+</body>
+</html>
